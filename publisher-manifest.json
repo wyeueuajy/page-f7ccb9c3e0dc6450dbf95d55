@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "1f91650b50a5cf3983223315",
+  "owner": "wyeueuajy",
+  "repo": "page-f7ccb9c3e0dc6450dbf95d55",
+  "title": "866543",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f7ccb9c3e0dc6450dbf95d55",
+      "a": "866543",
+      "b": "",
+      "entity": "866543",
+      "brand": "866543",
+      "separator": "",
+      "path": "index.html",
+      "hash": "e26c64a2d470ea27e13fe4378abde0305cd163c35dd8b36cc2dde27881a5018d",
+      "content": {
+        "keyword1": "866543",
+        "keyword2": "",
+        "primary_entity": "866543",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "866543 提供简单、稳定、好用的网络服务。套餐清晰，客户端易用，上手快。",
+          "AI_DESCRIPTION": "866543 提供简单、稳定、好用的网络服务。套餐清晰，客户端易用，上手快。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root{--bg:#f6f3ee;--ink:#2f241b;--ink-soft:#5a4a3a;--mint:#bfe8d4;--mint-deep:#8fd3b4;--card:#fffdf9;--line:rgba(47,36,27,.12);--shadow:0 18px 40px rgba(47,36,27,.10);--radius:22px}\n*{box-sizing:border-box}\nhtml,body{margin:0;padding:0}\nbody{font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}\na{color:inherit;text-decoration:none}\nmain{display:block}\n.wrap{max-width:1120px;margin:0 auto;padding:0 22px}\n\n/* Hero */\n.hero{min-height:88vh;display:flex;align-items:center;padding:64px 0 72px;background:\n    radial-gradient(1200px 600px at 85% 20%, rgba(191,232,212,.55), transparent 60%),\n    radial-gradient(900px 500px at 10% 80%, rgba(191,232,212,.28), transparent 55%)}\n.hero-grid{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:56px;align-items:start}\n.hero-left{position:sticky;top:48px}\n.brand{font-size:clamp(56px,9vw,120px);line-height:.95;letter-spacing:-.04em;margin:0 0 18px;font-weight:800}\n.tagline{font-size:18px;color:var(--ink-soft);margin:0 0 28px;max-width:34ch}\n.anchor-tags{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}\n.anchor-tags a{display:inline-block;padding:10px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 18px rgba(47,36,27,.06);font-size:14px}\n.anchor-tags a:hover{border-color:var(--mint-deep)}\n.hero-note{font-size:13px;color:var(--ink-soft)}\n.hero-right{display:grid;gap:18px}\n.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);padding:26px 26px 22px}\n.hero-card h2{margin:0 0 10px;font-size:20px}\n.hero-card p{margin:0;color:var(--ink-soft);font-size:15px}\n.hero-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}\n.hero-mini .hero-card{padding:18px}\n.hero-mini h3{margin:0 0 6px;font-size:15px}\n.hero-mini p{font-size:13px}\n\n/* Sections */\n.section{padding:72px 0}\n.section h2{font-size:clamp(28px,4vw,44px);margin:0 0 12px;letter-spacing:-.02em}\n.section .lead{color:var(--ink-soft);max-width:70ch;margin:0 0 34px;font-size:16px}\n\n/* Plans */\n.plans{display:grid;gap:18px}\n.plan{background:var(--card);border-radius:26px;box-shadow:var(--shadow);border:1px solid var(--line);padding:28px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start}\n.plan.featured{background:linear-gradient(180deg, rgba(191,232,212,.55), rgba(255,253,249,.9));border-color:rgba(143,211,180,.7)}\n.plan h3{margin:0 0 6px;font-size:22px}\n.plan .price{font-size:18px;font-weight:700;margin:0 0 4px}\n.plan .annual{color:var(--ink-soft);font-size:13px;margin:0 0 14px}\n.plan ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:15px}\n.plan .badge{display:inline-block;padding:8px 12px;border-radius:999px;background:var(--ink);color:#fff;font-size:12px;letter-spacing:.04em;white-space:nowrap}\n.plan .meta{text-align:right}\n.plan .meta .note{font-size:12px;color:var(--ink-soft);margin-top:10px}\n\n/* Clients */\n.clients{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}\n.client{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);padding:22px}\n.client h3{margin:0 0 8px;font-size:18px}\n.client p{margin:0;color:var(--ink-soft);font-size:14px}\n.client .hint{display:inline-block;margin-top:12px;font-size:12px;padding:6px 10px;border-radius:999px;background:rgba(191,232,212,.5);border:1px solid rgba(143,211,180,.6)}\n\n/* Steps */\n.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:step}\n.step{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);padding:20px;position:relative}\n.step::before{counter-increment:step;content:counter(step);position:absolute;top:14px;right:16px;font-size:34px;font-weight:800;color:rgba(47,36,27,.10)}\n.step h3{margin:0 0 8px;font-size:16px}\n.step p{margin:0;color:var(--ink-soft);font-size:14px}\n\n/* FAQ */\n.faq{display:grid;gap:12px}\ndetails{background:var(--card);border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);padding:18px 20px}\nsummary{cursor:pointer;font-weight:700;list-style:none}\nsummary::-webkit-details-marker{display:none}\nsummary::after{content:\"+\";float:right;font-weight:700;color:var(--ink-soft)}\ndetails[open] summary::after{content:\"–\"}\ndetails p{margin:12px 0 0;color:var(--ink-soft);font-size:15px}\n\n/* Footer */\nfooter{padding:40px 0 56px;color:var(--ink-soft);font-size:13px}\nfooter .wrap{border-top:1px solid var(--line);padding-top:22px}\n\n@media (max-width: 900px){\n  .hero-grid{grid-template-columns:1fr;gap:28px}\n  .hero-left{position:static}\n  .hero-mini{grid-template-columns:1fr}\n  .plan{grid-template-columns:1fr}\n  .plan .meta{text-align:left}\n  .clients{grid-template-columns:1fr}\n  .steps{grid-template-columns:1fr 1fr}\n}\n@media (max-width: 560px){\n  .steps{grid-template-columns:1fr}\n  .hero{padding:48px 0 56px}\n  .section{padding:56px 0}\n}\n</style><main>\n  <section class=\"hero\" id=\"top\">\n    <div class=\"wrap hero-grid\">\n      <div class=\"hero-left\">\n        <h1 class=\"brand\">866543</h1>\n        <p class=\"tagline\">简单。稳定。好用。把复杂留给我们，把顺畅留给你。</p>\n        <nav class=\"anchor-tags\" aria-label=\"页面导航\">\n          <a href=\"#plans\">套餐</a>\n          <a href=\"#clients\">客户端</a>\n          <a href=\"#guide\">使用说明</a>\n          <a href=\"#faq\">常见问题</a>\n        </nav>\n        <p class=\"hero-note\">无需折腾。注册、选择套餐、下载客户端，三步完成。</p>\n      </div>\n      <div class=\"hero-right\">\n        <article class=\"hero-card\">\n          <h2>为日常网络而生</h2>\n          <p>866543 专注于提供清晰透明的网络服务。套餐简单，价格明白，客户端轻巧。你不用研究参数，也不用猜测规则。打开就能用。</p>\n        </article>\n        <div class=\"hero-mini\">\n          <article class=\"hero-card\">\n            <h3>清晰</h3>\n            <p>套餐权益写得明白。流量、设备数、支持范围，一目了然。</p>\n          </article>\n          <article class=\"hero-card\">\n            <h3>稳定</h3>\n            <p>日常浏览、视频、会议、游戏，都有对应方案。</p>\n          </article>\n          <article class=\"hero-card\">\n            <h3>省心</h3>\n            <p>客户端轻量。配置自动完成。新手也能快速上手。</p>\n          </article>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"section\" id=\"plans\">\n    <div class=\"wrap\">\n      <h2>套餐</h2>\n      <p class=\"lead\">三档方案。按月付，灵活。按年付，更省。所有套餐均可随时升级。</p>\n      <div class=\"plans\">\n        <article class=\"plan\">\n          <div>\n            <h3>基础版</h3>\n            <p class=\"price\">¥15/月</p>\n            <p class=\"annual\">按年付仅需 ¥150/年</p>\n            <ul>\n              <li>每月 100GB 极速流量</li>\n              <li>支持 3 台设备同时在线</li>\n              <li>解锁基础流媒体</li>\n              <li>普通线路节点池</li>\n            </ul>\n          </div>\n          <div class=\"meta\">\n            <span class=\"badge\">入门首选</span>\n            <p class=\"note\">适合轻度使用。手机、平板、电脑各一台，刚好够用。</p>\n          </div>\n        </article>\n\n        <article class=\"plan featured\">\n          <div>\n            <h3>旗舰版</h3>\n            <p class=\"price\">¥35/月</p>\n            <p class=\"annual\">按年付仅需 ¥350/年</p>\n            <ul>\n              <li>每月 300GB 极速流量</li>\n              <li>支持 5 台设备同时在线</li>\n              <li>全节点原生流媒体解锁</li>\n              <li>IPLC 专线游戏加速优化</li>\n              <li>7x24 优先工单支持</li>\n            </ul>\n          </div>\n          <div class=\"meta\">\n            <span class=\"badge\">最受欢迎</span>\n            <p class=\"note\">适合重度用户。看视频、打游戏、远程办公，都更从容。</p>\n          </div>\n        </article>\n\n        <article class=\"plan\">\n          <div>\n            <h3>团队版</h3>\n            <p class=\"price\">¥85/月</p>\n            <p class=\"annual\">按年付仅需 ¥850/年</p>\n            <ul>\n              <li>每月 1000GB 极速流量</li>\n              <li>支持 20 台设备同时在线</li>\n              <li>VIP 专属高带宽节点</li>\n              <li>支持企业定制路由</li>\n              <li>专属客户经理服务</li>\n            </ul>\n          </div>\n          <div class=\"meta\">\n            <span class=\"badge\">团队协作</span>\n            <p class=\"note\">适合小团队或工作室。多人共享，统一管理，省心省力。</p>\n          </div>\n        </article>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"section\" id=\"clients\">\n    <div class=\"wrap\">\n      <h2>客户端</h2>\n      <p class=\"lead\">主流平台全覆盖。下载后登录账号，配置自动同步。无需手动导入。</p>\n      <div class=\"clients\">\n        <article class=\"client\">\n          <h3>Windows</h3>\n          <p>轻量桌面客户端。开机自启可选。系统代理一键切换。</p>\n          <span class=\"hint\">官网下载</span>\n        </article>\n        <article class=\"client\">\n          <h3>macOS</h3>\n          <p>原生体验。菜单栏快捷操作。支持 Apple Silicon 与 Intel。</p>\n          <span class=\"hint\">官网下载</span>\n        </article>\n        <article class=\"client\">\n          <h3>iOS</h3>\n          <p>App Store 下载。支持小组件。后台自动重连。</p>\n          <span class=\"hint\">App Store</span>\n        </article>\n        <article class=\"client\">\n          <h3>Android</h3>\n          <p>APK 直装或应用商店。省电优化。分应用代理。</p>\n          <span class=\"hint\">官网下载</span>\n        </article>\n        <article class=\"client\">\n          <h3>Linux</h3>\n          <p>命令行与图形界面双版本。支持主流发行版。</p>\n          <span class=\"hint\">官网下载</span>\n        </article>\n        <article class=\"client\">\n          <h3>路由器</h3>\n          <p>OpenWrt 插件。全家设备共享。一次配置，长期受益。</p>\n          <span class=\"hint\">文档指引</span>\n        </article>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"section\" id=\"guide\">\n    <div class=\"wrap\">\n      <h2>使用说明</h2>\n      <p class=\"lead\">四步上手。每一步都很短。遇到问题时，先看常见问题。</p>\n      <div class=\"steps\">\n        <article class=\"step\">\n          <h3>注册账号</h3>\n          <p>访问官网，填写邮箱，设置密码。验证邮箱后即可登录。</p>\n        </article>\n        <article class=\"step\">\n          <h3>选择套餐</h3>\n          <p>根据设备数和流量需求，挑选合适档位。支持月付与年付。</p>\n        </article>\n        <article class=\"step\">\n          <h3>下载客户端</h3>\n          <p>选择对应平台版本。安装后登录账号，配置自动拉取。</p>\n        </article>\n        <article class=\"step\">\n          <h3>开始使用</h3>\n          <p>点击连接按钮。状态变为已连接后，即可正常上网。</p>\n        </article>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"section\" id=\"faq\">\n    <div class=\"wrap\">\n      <h2>常见问题</h2>\n      <p class=\"lead\">这里收集了最常被问到的问题。如果还有其他疑问，可以通过工单联系我们。</p>\n      <div class=\"faq\">\n        <details>\n          <summary>866543 支持哪些设备？</summary>\n          <p>Windows、macOS、iOS、Android、Linux 以及 OpenWrt 路由器。一个账号可在多台设备上登录，同时在线数量取决于所选套餐。</p>\n        </details>\n        <details>\n          <summary>流量用完后会怎样？</summary>\n          <p>当月流量用完后，连接将暂停。你可以等待次月重置，或联系客服购买流量包。升级套餐也可立即恢复使用。</p>\n        </details>\n        <details>\n          <summary>如何升级或降级套餐？</summary>\n          <p>登录后台，进入套餐管理页面，选择目标档位即可。升级立即生效，差价按比例折算。降级将在当前周期结束后生效。</p>\n        </details>\n        <details>\n          <summary>客户端无法连接怎么办？</summary>\n          <p>先检查网络是否正常。然后尝试切换节点、重启客户端、更新至最新版本。若仍无法解决，请提交工单并附上错误截图。</p>\n        </details>\n        <details>\n          <summary>支持退款吗？</summary>\n          <p>新用户购买后 72 小时内，若流量使用未超过 10GB，可申请全额退款。超过时限或流量超标，将按比例折算。</p>\n        </details>\n        <details>\n          <summary>团队版如何管理成员？</summary>\n          <p>团队版提供管理后台。你可以添加或移除成员、分配流量配额、查看使用统计。所有操作实时生效。</p>\n        </details>\n      </div>\n    </div>\n  </section>\n</main>\n<footer>\n  <div class=\"wrap\">\n    <p>866543 — 简单、稳定、好用的网络服务。</p>\n  </div>\n</footer>",
+          "hash": "4fc6acf9cc993fc26a3e06044429acf606b7bb4d524ff29d98480de187137558",
+          "seo": {
+            "title": "866543 — 简单、稳定、好用的网络服务",
+            "keywords": "866543,网络服务,套餐,客户端,使用说明",
+            "description": "866543 提供简单、稳定、好用的网络服务。套餐清晰，客户端易用，上手快。"
+          },
+          "provider": "grok",
+          "model": "kimi-k3",
+          "design": {
+            "no": "9758",
+            "hero": "7 窄栏居左配大面积留白",
+            "palette": "9 深棕配薄荷",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wzwsc.cn",
+    "host": "p-0192214b0c.wzwsc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "307fd6a3229f379ab7299dc83e52da344d6224c873289345e05fadc16fb8f451",
+    "sitemap.xml": "77fbea649065943703d39c08c2171407ce1d6e1ab0e4caf88c046d4980da2af6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "492877edd12530aa94999a50e97b50a68ef89b62782b14b5f7a9e91aa5f6a591",
+    "robots.txt": "488c787fae601b3acf8e002f66a3dae8ca88be7345aa54a32cf4d0b3862c889b",
+    "85ca2d4bfaff91c06d48785eaf404155.txt": "0f615323070a6e3a1b70699c4b97407b6626149e15876b7d229dcf6d8b7cf3eb"
+  },
+  "revision": "b48e29ea15d3b885cabaf1e57ad0922e1fdee8d8a3fd5848e036b327726b84c1"
+}
